@@ -1,0 +1,120 @@
+{
+  "user": {
+    "id": 123,
+    "profile": {
+      "personal": {
+        "firstName": "Jane",
+        "lastName": "Smith",
+        "dateOfBirth": "1990-05-15",
+        "address": {
+          "street": "123 Main St",
+          "city": "Anytown",
+          "state": "CA",
+          "zipCode": "12345",
+          "coordinates": {
+            "latitude": 37.7749,
+            "longitude": -122.4194
+          }
+        }
+      },
+      "Recruitment": {
+        "theme": "dark",
+        "RecordOutput": [
+          {
+          "Vacancy": "Software Engineer",
+          "Candidate": "Gayatri kumar reddy",
+          "HiringManager": "Timothy Lewis Amiano",
+          "DateofApplication": "2026-05-04",
+          "Status": "Application Initiated"
+          },
+          {
+          "Vacancy": "Senior QA Lead",
+          "Candidate": "Brooklyn Shiloh Gutkowski",
+          "HiringManager": "Timothy Lewis Amiano",
+          "DateofApplication": "2026-05-04",
+          "Status": "Application Initiated"
+          }
+        ],
+        "RecordInput": [
+          {
+          "Vacancy": "Software Engineer",
+          "FirstName": "Gayatri",
+          "MiddleName": "kumar",
+          "LastName": "Reddy",
+          "Email": "gayatri@gmail.com",
+          "DateofApplication": "2026-05-04"
+          },
+          {
+          "Vacancy": "Senior QA Lead",
+          "FirstName": "Brooklyn",
+          "MiddleName": "Shiloh",
+          "LastName": "Gutkowski",
+          "Email": "frah@gmail.com",
+          "DateofApplication": "2026-05-04"
+          }
+        ],
+        "privacy": {
+          "profileVisible": true,
+          "dataSharing": false
+        }
+      }
+    },
+    "account": {
+      "type": "premium",
+      "createdAt": "2023-01-01T00:00:00Z",
+      "lastLogin": "2024-01-20T15:30:00Z",
+      "settings": {
+        "language": "en",
+        "timezone": "America/Los_Angeles",
+        "currency": "USD"
+      }
+    }
+  },
+  "orangeHRM": {
+    "addEmployee": {
+      "validEmployee1": {
+        "firstName": "John",
+        "lastName": "Doe"
+      },
+      "autoGenerateEmployee": {
+        "firstName": "Auto",
+        "lastName": "Generate"
+      },
+      "firstNameOnly": {
+        "firstName": "FirstOnly"
+      },
+      "duplicateEmployee": {
+        "firstName": "Duplicate",
+        "lastName": "Test"
+      },
+      "searchEmployee": {
+        "firstName": "SearchTest",
+        "lastName": "Worker"
+      },
+      "partialNameEmployee": {
+        "firstName": "JoPartial",
+        "lastName": "Search"
+      },
+      "idSearchEmployee": {
+        "firstName": "IdSearch",
+        "lastName": "Test"
+      },
+      "nationalityEmployee": {
+        "firstName": "NatlTest",
+        "lastName": "Person"
+      },
+      "tc009Employee": {
+        "longFirstName": "Abcdefghijklmnopqrstu",
+        "lastName": "Exceed"
+      }
+    },
+    "search": {
+      "exactName": "SearchTest Worker",
+      "partialName": "Jo",
+      "employmentStatus": "Full-Time Permanent"
+    },
+    "personalDetails": {
+      "nationality": "British"
+    }
+  }
+}
